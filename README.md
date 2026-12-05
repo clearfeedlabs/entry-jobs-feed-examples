@@ -36,7 +36,7 @@ Pay per result: **$2.50 per 1,000 jobs**, with no subscription. The [Store page]
 ## Related Clearfeed Labs Actors
 - [ATS Jobs Scraper API: Greenhouse, Lever, Ashby & Recruitee](https://apify.com/clearfeedlabs/ats-jobs-feed): live job postings from company ATS boards
 - [Grants.gov Scraper & Grant Finder API: NSF, NIH Fellowships](https://apify.com/clearfeedlabs/grant-fellowship-radar): federal grants and fellowships with deadlines
-- [SEC Form D Scraper: Startup Funding Leads Feed (EDGAR)](https://apify.com/clearfeedlabs/form-d-funding-feed): newly funded companies from SEC Form D
+- [SEC Form D Scraper: Startup Funding Rounds](https://apify.com/clearfeedlabs/form-d-funding-feed): newly funded companies from SEC Form D
 - [All Clearfeed Labs Actors](https://apify.com/clearfeedlabs)
 
 ## FAQ
